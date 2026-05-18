@@ -1,0 +1,37 @@
+# RunPod Serverless Endpoint Configuration
+# Reference: https://docs.runpod.io/serverless/endpoints
+
+endpoint:
+  name: srt-engine
+  image: edy/srt-engine:latest
+  gpu: RTX 4090
+  gpuCount: 1
+  workers:
+    min: 0
+    max: 3
+  idleTimeout: 10
+  flashboot: true
+  containerDiskSizeGb: 20
+  volumes:
+    - mountPath: /tmp
+      sizeGb: 10
+      type: ephemeral
+  env:
+    WHISPER_MODEL: large-v3
+    WHISPER_DEVICE: cuda
+    WHISPER_COMPUTE: float16
+    CORRECTION_BATCH_SIZE: "12"
+    CORRECTION_MODEL: qwen3.5:cloud
+    MAX_FILE_SIZE_MB: "2048"
+    WEBHOOK_TIMEOUT_SECONDS: "60"
+    HEALTH_CHECK_ENABLED: "true"
+
+# Optional: GPU alternatives for different budgets
+# Uncomment one to override the `gpu` field above
+# budget_gpus:
+#   - RTX 4090        # $0.00031/sec, 24GB VRAM
+#   - RTX A4000       # $0.00020/sec, 16GB VRAM
+# performance_gpus:
+#   - L40S            # $0.00053/sec, 48GB VRAM
+#   - A100 80GB       # $0.00076/sec, 80GB VRAM
+#   - H100            # $0.00140/sec, 80GB VRAM

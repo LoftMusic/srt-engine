@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  srt-engine:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - WHISPER_MODEL=large-v3
+      - WHISPER_DEVICE=cuda
+      - WHISPER_COMPUTE=float16
+      - CORRECTION_BATCH_SIZE=12
+    volumes:
+      - ./cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+# For local testing with GPU:
+# docker-compose up
+# Then POST to http://localhost:8000/run with JSON body
