@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRT Engine — AI Subtitles That Read Like Humans Wrote Them</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">SRT Engine</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="https://github.com/LoftMusic/srt-engine" class="nav-cta">GitHub →</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-container">
+            <div class="hero-badge">◆ Open Source</div>
+            <h1 class="hero-title">
+                AI Subtitles That<br>
+                <span class="gradient-text">Read Like Humans</span><br>
+                Wrote Them
+            </h1>
+            <p class="hero-subtitle">
+                Whisper-powered transcription with sentence-aware segmentation and LLM correction.
+                Local or serverless. Any language.
+            </p>
+            <div class="hero-cta">
+                <a href="https://github.com/LoftMusic/srt-engine" class="btn btn-primary">
+                    Get Started Free
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary">
+                    See How It Works
+                </a>
+            </div>
+
+            <!-- Code Preview -->
+            <div class="code-preview">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="code-title">terminal</span>
+                </div>
+                <pre class="code-body"><code>$ python srt_engine.py video.mp4 --lang ro
+
+[INFO] Extracting audio... done
+[INFO] Loading whisper-large-v3... done
+[INFO] Transcribing... 45% ████░░░░░░ ETA 2:30
+[INFO] Detected: Romanian (99.2% confidence)
+[INFO] Correcting with LLM... done
+[INFO] Saved: video.srt (247 segments, 98.1% accuracy)</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Features</span>
+                <h2>Built for professionals who care about subtitles</h2>
+                <p>Not just transcription. Proper subtitles with correct timing, sentence boundaries, and grammar.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Sentence-Aware Segmentation</h3>
+                    <p>Groups words by sentences, not arbitrary time chunks. No more subtitles that split mid-sentence.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>LLM Correction</h3>
+                    <p>Optional AI proofreading fixes grammar, punctuation, and diacritics in any language.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast & Local</h3>
+                    <p>Runs on your machine with faster-whisper. No uploads, no waiting, no API costs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Any Language</h3>
+                    <p>Auto-detects 99+ languages. Romanian, English, French, German, Spanish, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📐</div>
+                    <h3>Smart Constraints</h3>
+                    <p>Respects subtitle standards: max 8s duration, 80 chars per line. Auto-splits if needed.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">☁️</div>
+                    <h3>Serverless Deploy</h3>
+                    <p>One-click deploy to RunPod. GPU spins up on demand. Pay only when processing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How It Works</span>
+                <h2>Three steps to perfect subtitles</h2>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Drop your video</h3>
+                        <p>Drag and drop any video or audio file. SRT Engine auto-extracts audio and detects the language.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>AI transcribes & segments</h3>
+                        <p>Whisper generates timestamps. Sentence-aware merging groups by meaning, not just time.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Optional LLM correction</h3>
+                        <p>Send segments to any OpenAI-compatible API for grammar, punctuation, and diacritic fixes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Pricing</span>
+                <h2>Use it free. Scale when ready.</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="pricing-price">$0</div>
+                        <p>Forever free. Open source.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Local transcription</li>
+                        <li>✓ All languages</li>
+                        <li>✓ SRT/VTT output</li>
+                        <li>✓ Sentence-aware segmentation</li>
+                        <li>✗ LLM correction</li>
+                        <li>✗ API access</li>
+                    </ul>
+                    <a href="https://github.com/LoftMusic/srt-engine" class="btn btn-secondary">Get Started</a>
+                </div>
+
+                <div class="pricing-card pricing-highlight">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="pricing-price">$9<span>/mo</span></div>
+                        <p>API + LLM correction included.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Free</li>
+                        <li>✓ LLM correction (any API)</li>
+                        <li>✓ REST API access</li>
+                        <li>✓ Batch processing</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ 10,000 mins/mo</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Coming Soon</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Serverless</h3>
+                        <div class="pricing-price">Pay-per-use</div>
+                        <p>RunPod GPU. Zero idle cost.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ GPU transcription</li>
+                        <li>✓ Scales to zero</li>
+                        <li>✓ ~$0.003/min processed</li>
+                        <li>✓ No servers to manage</li>
+                        <li>✓ Global edge deployment</li>
+                        <li>✓ Custom pricing</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="cta-container">
+            <h2>Ready for subtitles that don't suck?</h2>
+            <p>Join hundreds of creators using SRT Engine for professional subtitles.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/LoftMusic/srt-engine" class="btn btn-primary btn-large">
+                    Get Started on GitHub →
+                </a>
+            </div>
+            <p class="cta-note">Free. Open source. No signup required.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-icon">◈</span>
+                <span>SRT Engine</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/LoftMusic/srt-engine">GitHub</a>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="footer-copy">
+                Open source under MIT License. Built by Edy.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
